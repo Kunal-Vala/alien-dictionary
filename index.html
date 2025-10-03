@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alien Dictionary Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>👽 Alien Dictionary Game</h1>
+    <p>Guess the alien alphabet order based on the given words!</p>
+
+    <div id="words" class="words-box"></div>
+
+    <input type="text" id="guess" placeholder="Enter guessed order (e.g. abcdef)">
+    <button onclick="checkGuess()">Submit Guess</button>
+    <button onclick="showHint()">💡 Show Hint</button>
+    <button onclick="toggleGraph()">📊 Show Graph</button>
+
+    <div id="hint" class="hint"></div>
+    <div id="result" class="result"></div>
+    <button onclick="newGame()">🔄 New Game</button>
+
+    <canvas id="graphCanvas" width="500" height="400" style="display:none;"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
